@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KukuApp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <span class="app-name">KukuApp</span>
+    </header>
+
+    <main class="feed">
+
+        <div class="post-header">
+            <div class="avatar-ring">
+                <div class="avatar">K</div>
+            </div>
+            <div class="post-user">
+                <span class="username">kukuapp</span>
+                <span class="timestamp">just now</span>
+            </div>
+            <button class="more-btn" aria-label="More options">•••</button>
+        </div>
+
+        <div class="result-card">
+            <div class="score-section">
+                <div id="displayName" class="score">Hello</div>
+                <div class="score-label">Your Name</div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="stats">
+                <div class="stat-row">
+                    <span class="stat-label">Characters</span>
+                    <span class="stat-value" id="statChars">5</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-label">Uniqueness</span>
+                    <span class="stat-value" id="statUnique">A+</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-label">Vibe</span>
+                    <span class="stat-value" id="statVibe">✨ Great</span>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter your name…"
+                autocomplete="off"
+                class="name-input"
+            >
+            <button class="cta-btn">View Full Report</button>
+        </div>
+
+        <div class="action-row">
+            <div class="action-left">
+                <button class="icon-btn" id="likeBtn" aria-label="Like">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <button class="icon-btn" aria-label="Comment">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                </button>
+                <button class="icon-btn" aria-label="Share">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"/>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                    </svg>
+                </button>
+            </div>
+            <button class="icon-btn" aria-label="Save">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="likes-row">
+            <span id="likeCount" class="like-count">2,914 likes</span>
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
